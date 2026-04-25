@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans overflow-hidden;
+  }
+}
+
+.glass-panel {
+  @apply backdrop-blur-xl bg-white/10 border border-white/20 shadow-2xl;
+}
+
+.glass-card {
+  @apply backdrop-blur-md bg-white/5 border border-white/10;
+}
+
+.mesh-blob {
+  @apply absolute rounded-full blur-[120px] opacity-40;
+}
+
+.cyan-blob { @apply mesh-blob bg-cyan-600 w-[600px] h-[600px]; }
+.purple-blob { @apply mesh-blob bg-purple-600 w-[500px] h-[500px]; }
+.pink-blob { @apply mesh-blob bg-pink-600 w-[300px] h-[300px]; }
+
+.snake-food-glow {
+  box-shadow: 0 0 15px rgba(236,72,153,1);
+}
+
+.snake-head-glow {
+  box-shadow: 0 0 10px rgba(34,211,238,0.8);
+}
+
+
